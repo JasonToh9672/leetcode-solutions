@@ -81,8 +81,8 @@ if __name__ == "__main__":
 
 
 # What I learned:
-# - Two jobs, two functions: isSameTree compare the tree starting here with subRoot (no searching),
-#   isSubtree check for it: here, OR in my left tree, OR in my right tree (like contains).
+# - Two jobs, two functions: isSameTree compares the tree starting here with subRoot (no searching),
+#   isSubtree searches for it: here, OR in my left tree, OR in my right tree (like contains).
 # - Each child searches ITS OWN tree (root.left / root.right), but for the same subRoot (it never changes).
 # - Mistake 1: called isSameTree without return, so the answer was thrown away and the function gave None.
 # - Mistake 2: called self.isSubtree(root, subRoot) on the SAME root → never gets smaller, so it never reaches the base case" → RecursionError
