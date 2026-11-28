@@ -22,3 +22,4 @@ Each file includes my first attempt, the improved solution, its time and space c
 | 202 | [Happy Number](13_happy_number.py) | Easy | Keep replacing n with the sum of its squared digits; a set spots a loop (same idea as 141) | O(log n) | O(log n) |
 | 104 | [Maximum Depth of Binary Tree](14_maximum_depth_of_binary_tree.py) | Easy | Recursion: 1 + the depth of the DEEPER child (max), empty = 0 | O(n) | O(h) |
 | 226 | [Invert Binary Tree](15_invert_binary_tree.py) | Easy | Recursion: swap my two children, then invert each child's subtree; return the root | O(n) | O(h) |
+| 100 | [Same Tree](16_same_tree.py) | Easy | Recursion on a pair: both None → True, one None or different values → False, else both child pairs | O(n) | O(h) |
