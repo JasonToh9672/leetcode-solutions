@@ -23,3 +23,4 @@ Each file includes my first attempt, the improved solution, its time and space c
 | 104 | [Maximum Depth of Binary Tree](14_maximum_depth_of_binary_tree.py) | Easy | Recursion: 1 + the depth of the DEEPER child (max), empty = 0 | O(n) | O(h) |
 | 226 | [Invert Binary Tree](15_invert_binary_tree.py) | Easy | Recursion: swap my two children, then invert each child's subtree; return the root | O(n) | O(h) |
 | 100 | [Same Tree](16_same_tree.py) | Easy | Recursion on a pair: both None → True, one None or different values → False, else both child pairs | O(n) | O(h) |
+| 572 | [Subtree of Another Tree](17_subtree_of_another_tree.py) | Easy | At each node: same tree here (isSameTree), or search left, or search right | O(n · m) | O(h) |
