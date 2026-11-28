@@ -20,3 +20,4 @@ Each file includes my first attempt, the improved solution, its time and space c
 | 141 | [Linked List Cycle](11_linked_list_cycle.py) | Easy | Fast and slow pointers: if there's a cycle, the fast one catches the slow one | O(n) | O(1) |
 | 136 | [Single Number](12_single_number.py) | Easy | XOR every number: pairs cancel out (x ^ x = 0), leaving the single one | O(n) | O(1) |
 | 202 | [Happy Number](13_happy_number.py) | Easy | Keep replacing n with the sum of its squared digits; a set spots a loop (same idea as 141) | O(log n) | O(log n) |
+| 104 | [Maximum Depth of Binary Tree](14_maximum_depth_of_binary_tree.py) | Easy | Recursion: 1 + the depth of the DEEPER child (max), empty = 0 | O(n) | O(h) |
