@@ -25,3 +25,4 @@ Each file includes my first attempt, the improved solution, its time and space c
 | 100 | [Same Tree](16_same_tree.py) | Easy | Recursion on a pair: both None → True, one None or different values → False, else both child pairs | O(n) | O(h) |
 | 572 | [Subtree of Another Tree](17_subtree_of_another_tree.py) | Easy | At each node: same tree here (isSameTree), or search left, or search right | O(n · m) | O(h) |
 | 110 | [Balanced Binary Tree](18_balanced_binary_tree.py) | Easy | At every node: abs(left depth - right depth) <= 1, and both children balanced | O(n²) | O(h) |
+| 543 | [Diameter of Binary Tree](19_diameter_of_binary_tree.py) | Easy | One walk: return each node's height, and track the best left + right bend in self.best | O(n) | O(h) |
