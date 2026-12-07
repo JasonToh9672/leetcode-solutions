@@ -28,3 +28,4 @@ Each file includes my first attempt, the improved solution, its time and space c
 | 543 | [Diameter of Binary Tree](19_diameter_of_binary_tree.py) | Easy | One walk: return each node's height, and track the best left + right bend in self.best | O(n) | O(h) |
 | 235 | [Lowest Common Ancestor of a BST](20_lowest_common_ancestor_of_a_bst.py) | Medium | Walk down from the root: both smaller → left, both bigger → right, else this node is where p and q split | O(h) | O(1) |
 | 102 | [Binary Tree Level Order Traversal](21_binary_tree_level_order_traversal.py) | Medium | BFS with a deque: at the start of each level measure len(queue), pop exactly that many, append their children | O(n) | O(n) |
+| 199 | [Binary Tree Right Side View](22_binary_tree_right_side_view.py) | Medium | BFS level by level; after each level's for loop, node is the last one popped = the rightmost | O(n) | O(n) |
