@@ -7,28 +7,28 @@ Each file includes my first attempt, the improved solution, its time and space c
 
 | # | Problem | Difficulty | Key idea | Time | Space |
 |---|---|---|---|---|---|
-| 217 | [Contains Duplicate](01_contains_duplicate.py) | Easy | Set for instant lookup | O(n) | O(n) |
-| 242 | [Valid Anagram](02_valid_anagram.py) | Easy | Count letters with a dict | O(n) | O(n) |
-| 1 | [Two Sum](03_two_sum.py) | Easy | Dict of seen numbers → positions | O(n) | O(n) |
-| 125 | [Valid Palindrome](04_valid_palindrome.py) | Easy | Two pointers moving inward from both ends | O(n) | O(1) |
-| 121 | [Best Time to Buy and Sell Stock](05_best_time_to_buy_and_sell_stock.py) | Easy | Track the lowest price so far (running minimum) | O(n) | O(1) |
-| 20 | [Valid Parentheses](06_valid_parentheses.py) | Easy | Stack: push openings, pop and match on closings | O(n) | O(n) |
-| 704 | [Binary Search](07_binary_search.py) | Easy | Check the middle, throw away the half that can't contain the target | O(log n) | O(1) |
-| 268 | [Missing Number](08_missing_number.py) | Easy | Sum of 0..n minus the sum of the list = the missing number | O(n) | O(1) |
-| 206 | [Reverse Linked List](09_reverse_linked_list.py) | Easy | Walk once with previous/current/next_node; bookmark the next node, then turn each arrow around | O(n) | O(1) |
-| 21 | [Merge Two Sorted Lists](10_merge_two_sorted_lists.py) | Easy | Dummy node + tail: compare the two fronts, attach the smaller, then attach the leftover | O(n + m) | O(1) |
-| 141 | [Linked List Cycle](11_linked_list_cycle.py) | Easy | Fast and slow pointers: if there's a cycle, the fast one catches the slow one | O(n) | O(1) |
-| 136 | [Single Number](12_single_number.py) | Easy | XOR every number: pairs cancel out (x ^ x = 0), leaving the single one | O(n) | O(1) |
-| 202 | [Happy Number](13_happy_number.py) | Easy | Keep replacing n with the sum of its squared digits; a set spots a loop (same idea as 141) | O(log n) | O(log n) |
-| 104 | [Maximum Depth of Binary Tree](14_maximum_depth_of_binary_tree.py) | Easy | Recursion: 1 + the depth of the DEEPER child (max), empty = 0 | O(n) | O(h) |
-| 226 | [Invert Binary Tree](15_invert_binary_tree.py) | Easy | Recursion: swap my two children, then invert each child's subtree; return the root | O(n) | O(h) |
-| 100 | [Same Tree](16_same_tree.py) | Easy | Recursion on a pair: both None → True, one None or different values → False, else both child pairs | O(n) | O(h) |
-| 572 | [Subtree of Another Tree](17_subtree_of_another_tree.py) | Easy | At each node: same tree here (isSameTree), or search left, or search right | O(n · m) | O(h) |
-| 110 | [Balanced Binary Tree](18_balanced_binary_tree.py) | Easy | At every node: abs(left depth - right depth) <= 1, and both children balanced | O(n²) | O(h) |
-| 543 | [Diameter of Binary Tree](19_diameter_of_binary_tree.py) | Easy | One walk: return each node's height, and track the best left + right bend in self.best | O(n) | O(h) |
-| 235 | [Lowest Common Ancestor of a BST](20_lowest_common_ancestor_of_a_bst.py) | Medium | Walk down from the root: both smaller → left, both bigger → right, else this node is where p and q split | O(h) | O(1) |
-| 102 | [Binary Tree Level Order Traversal](21_binary_tree_level_order_traversal.py) | Medium | BFS with a deque: at the start of each level measure len(queue), pop exactly that many, append their children | O(n) | O(n) |
-| 199 | [Binary Tree Right Side View](22_binary_tree_right_side_view.py) | Medium | BFS level by level; after each level's for loop, node is the last one popped = the rightmost | O(n) | O(n) |
-| 1448 | [Count Good Nodes in Binary Tree](23_count_good_nodes_in_binary_tree.py) | Medium | DFS: pass the biggest value above down, return good (0/1) + left count + right count | O(n) | O(h) |
-| 98 | [Validate Binary Search Tree](24_validate_binary_search_tree.py) | Medium | Recursion passing an allowed range (low, high) down: left child gets high = my value, right child gets low = my value; start with -inf/inf | O(n) | O(h) |
-| 230 | [Kth Smallest Element in a BST](25_kth_smallest_element_in_a_bst.py) | Medium | Inorder on a BST = sorted order: count at each visit, save the k-th in self.answer, stop early once found (None = not found yet) | O(h + k), worst O(n) | O(h) |
+| 217 | [Contains Duplicate](01_lc217_contains_duplicate.py) | Easy | Set for instant lookup | O(n) | O(n) |
+| 242 | [Valid Anagram](02_lc242_valid_anagram.py) | Easy | Count letters with a dict | O(n) | O(n) |
+| 1 | [Two Sum](03_lc1_two_sum.py) | Easy | Dict of seen numbers → positions | O(n) | O(n) |
+| 125 | [Valid Palindrome](04_lc125_valid_palindrome.py) | Easy | Two pointers moving inward from both ends | O(n) | O(1) |
+| 121 | [Best Time to Buy and Sell Stock](05_lc121_best_time_to_buy_and_sell_stock.py) | Easy | Track the lowest price so far (running minimum) | O(n) | O(1) |
+| 20 | [Valid Parentheses](06_lc20_valid_parentheses.py) | Easy | Stack: push openings, pop and match on closings | O(n) | O(n) |
+| 704 | [Binary Search](07_lc704_binary_search.py) | Easy | Check the middle, throw away the half that can't contain the target | O(log n) | O(1) |
+| 268 | [Missing Number](08_lc268_missing_number.py) | Easy | Sum of 0..n minus the sum of the list = the missing number | O(n) | O(1) |
+| 206 | [Reverse Linked List](09_lc206_reverse_linked_list.py) | Easy | Walk once with previous/current/next_node; bookmark the next node, then turn each arrow around | O(n) | O(1) |
+| 21 | [Merge Two Sorted Lists](10_lc21_merge_two_sorted_lists.py) | Easy | Dummy node + tail: compare the two fronts, attach the smaller, then attach the leftover | O(n + m) | O(1) |
+| 141 | [Linked List Cycle](11_lc141_linked_list_cycle.py) | Easy | Fast and slow pointers: if there's a cycle, the fast one catches the slow one | O(n) | O(1) |
+| 136 | [Single Number](12_lc136_single_number.py) | Easy | XOR every number: pairs cancel out (x ^ x = 0), leaving the single one | O(n) | O(1) |
+| 202 | [Happy Number](13_lc202_happy_number.py) | Easy | Keep replacing n with the sum of its squared digits; a set spots a loop (same idea as 141) | O(log n) | O(log n) |
+| 104 | [Maximum Depth of Binary Tree](14_lc104_maximum_depth_of_binary_tree.py) | Easy | Recursion: 1 + the depth of the DEEPER child (max), empty = 0 | O(n) | O(h) |
+| 226 | [Invert Binary Tree](15_lc226_invert_binary_tree.py) | Easy | Recursion: swap my two children, then invert each child's subtree; return the root | O(n) | O(h) |
+| 100 | [Same Tree](16_lc100_same_tree.py) | Easy | Recursion on a pair: both None → True, one None or different values → False, else both child pairs | O(n) | O(h) |
+| 572 | [Subtree of Another Tree](17_lc572_subtree_of_another_tree.py) | Easy | At each node: same tree here (isSameTree), or search left, or search right | O(n · m) | O(h) |
+| 110 | [Balanced Binary Tree](18_lc110_balanced_binary_tree.py) | Easy | At every node: abs(left depth - right depth) <= 1, and both children balanced | O(n²) | O(h) |
+| 543 | [Diameter of Binary Tree](19_lc543_diameter_of_binary_tree.py) | Easy | One walk: return each node's height, and track the best left + right bend in self.best | O(n) | O(h) |
+| 235 | [Lowest Common Ancestor of a BST](20_lc235_lowest_common_ancestor_of_a_bst.py) | Medium | Walk down from the root: both smaller → left, both bigger → right, else this node is where p and q split | O(h) | O(1) |
+| 102 | [Binary Tree Level Order Traversal](21_lc102_binary_tree_level_order_traversal.py) | Medium | BFS with a deque: at the start of each level measure len(queue), pop exactly that many, append their children | O(n) | O(n) |
+| 199 | [Binary Tree Right Side View](22_lc199_binary_tree_right_side_view.py) | Medium | BFS level by level; after each level's for loop, node is the last one popped = the rightmost | O(n) | O(n) |
+| 1448 | [Count Good Nodes in Binary Tree](23_lc1448_count_good_nodes_in_binary_tree.py) | Medium | DFS: pass the biggest value above down, return good (0/1) + left count + right count | O(n) | O(h) |
+| 98 | [Validate Binary Search Tree](24_lc98_validate_binary_search_tree.py) | Medium | Recursion passing an allowed range (low, high) down: left child gets high = my value, right child gets low = my value; start with -inf/inf | O(n) | O(h) |
+| 230 | [Kth Smallest Element in a BST](25_lc230_kth_smallest_element_in_a_bst.py) | Medium | Inorder on a BST = sorted order: count at each visit, save the k-th in self.answer, stop early once found (None = not found yet) | O(h + k), worst O(n) | O(h) |
