@@ -31,3 +31,4 @@ Each file includes my first attempt, the improved solution, its time and space c
 | 199 | [Binary Tree Right Side View](22_binary_tree_right_side_view.py) | Medium | BFS level by level; after each level's for loop, node is the last one popped = the rightmost | O(n) | O(n) |
 | 1448 | [Count Good Nodes in Binary Tree](23_count_good_nodes_in_binary_tree.py) | Medium | DFS: pass the biggest value above down, return good (0/1) + left count + right count | O(n) | O(h) |
 | 98 | [Validate Binary Search Tree](24_validate_binary_search_tree.py) | Medium | Recursion passing an allowed range (low, high) down: left child gets high = my value, right child gets low = my value; start with -inf/inf | O(n) | O(h) |
+| 230 | [Kth Smallest Element in a BST](25_kth_smallest_element_in_a_bst.py) | Medium | Inorder on a BST = sorted order: count at each visit, save the k-th in self.answer, stop early once found (None = not found yet) | O(h + k), worst O(n) | O(h) |
