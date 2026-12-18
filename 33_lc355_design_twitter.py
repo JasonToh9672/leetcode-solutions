@@ -2,7 +2,8 @@
 # https://leetcode.com/problems/design-twitter/
 # Pattern: design problem (state on self: dict of tweet lists + dict of follow sets + a time counter);
 #          feed = collect the tweets of the user + followees into a max-heap by time (negatives), pop up to 10
-# Time complexity: postTweet / follow / unfollow O(1); getNewsFeed O(N log N), N = tweets of the user + followees
+# Time complexity: postTweet / follow / unfollow O(1); getNewsFeed O(f + N log N) → O(N log N) when every person has a tweet
+#                  (f = people followed, N = tweets of the user + followees)
 # Space complexity: O(P + F) stored (P = all posts, F = all follow pairs); getNewsFeed uses O(N) for its heap
 # LeetCode runtime: 30 ms
 
@@ -116,7 +117,8 @@ getNewsFeed:
                × O(log N) per push                                        = O(N log N)
   pops:        at most 10 × O(log N)                                      = O(log N)
   total = O(f) + O(N log N) + O(log N)      ← one after another: add, keep the biggest
-        = O(N log N)
+        = O(f + N log N)                    ← different letters: keep both
+        = O(N log N) only if every person has at least one tweet (then f ≤ N)
   (Not f × N log N: that would push every tweet once per person. See Time_And_Space_Complexity.py.)
 
 Space:
